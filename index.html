@@ -274,7 +274,7 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
       <div class="when hoje" data-hoje>
         <b>Qua 18 · Sáb 21 · Qua 25 nov</b>
         <small>Duas noites de 4h e um sábado de 7h · Online pelo Zoom</small>
-        <small class="hoje-preco fechado" data-hoje-preco>A Turma Fundadora já viveu o Nível I. Os próximos níveis e turmas são anunciados primeiro a quem estiver na lista de espera.</small>
+        <small class="hoje-preco fechado" data-hoje-preco>A Turma Fundadora já viveu o Nível I. Os próximos níveis e turmas são anunciados a quem estiver na lista de espera.</small>
         <a class="btn" href="#lista-de-espera" data-hoje-btn>Entrar na lista de espera</a>
       </div>
       <p class="lema">«Onde mora a Presença Divina, fluem a Paz e a Harmonia.»</p>
@@ -698,7 +698,7 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
     <p class="note" style="margin-top:16px">As inscrições fecham na quarta, 18 de novembro, às 18h, antes do primeiro encontro, e não reabrem a meio do curso.</p>
     
     <div class="lista" id="lista-de-espera" hidden>
-      <p class="lista-txt">A Turma Fundadora já viveu o Nível I. Os próximos níveis e turmas são anunciados primeiro a quem estiver na lista de espera.</p>
+      <p class="lista-txt">A Turma Fundadora já viveu o Nível I. Os próximos níveis e turmas são anunciados a quem estiver na lista de espera.</p>
       <form class="mlf-espera" action="https://assets.mailerlite.com/jsonp/909226/forms/205210420980483231/subscribe" method="post" target="ml-sink-espera">
         <label for="le-nome">O teu nome</label>
         <input id="le-nome" name="fields[name]" type="text" autocomplete="given-name" required>
@@ -710,7 +710,7 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
         <p class="lista-priv">Uso o teu email só para te avisar quando abrir a próxima turma do Divine Spaces™. Podes sair quando quiseres. <a href="https://www.joaopaliteiro.com/portugu%C3%AAs/pol%C3%ADtica-de-privacidade" target="_blank" rel="noopener">Política de Privacidade</a></p>
       </form>
       <p class="lista-err" hidden>Não consegui enviar. Verifica o email e tenta outra vez, por favor.</p>
-      <p class="lista-ok" role="status" hidden><b>Já está! ✨</b> Ficaste na lista de espera. Enviei-te um email para confirmares: se não o vires em 5 minutos, procura no Spam ou em Promoções.</p>
+      <p class="lista-ok" role="status" hidden><b>Já está! ✨</b> Ficaste na lista de espera. Enviei-te um email: se não o vires em 5 minutos, procura no Spam ou em Promoções.</p>
     </div>
     <iframe name="ml-sink-espera" title="envio" hidden></iframe>
     <div class="grid2" style="margin-top:24px">
@@ -796,7 +796,7 @@ const ext = (a,h) => { if(!a) return; a.href=h; a.target="_blank"; a.rel="noopen
   /* v2 · bloco do 1.º ecrã: preço de hoje ou fecho */
   const hp = document.querySelector("[data-hoje-preco]"), hb = document.querySelector("[data-hoje-btn]");
   if (first) { hp.classList.remove("fechado"); hp.textContent = "Hoje: " + first.dataset.price + " · " + first.dataset.name; hb.textContent = "Garantir o meu lugar"; hb.href = "#precos"; hb.hidden = false; }
-  else { hp.classList.add("fechado"); hp.textContent = "A Turma Fundadora já viveu o Nível I. Os próximos níveis e turmas são anunciados primeiro a quem estiver na lista de espera.";
+  else { hp.classList.add("fechado"); hp.textContent = "A Turma Fundadora já viveu o Nível I. Os próximos níveis e turmas são anunciados a quem estiver na lista de espera.";
          hb.textContent = "Entrar na lista de espera"; hb.href = "#lista-de-espera"; hb.hidden = false; }
   hp.hidden = false;
   ext(document.querySelector("[data-house]"), wa("Olá João! Inscrevi-me no " + CURSO + ". A casa que vou trabalhar é: "));
